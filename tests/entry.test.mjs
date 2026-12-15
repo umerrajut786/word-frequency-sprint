@@ -13,7 +13,7 @@ test('solves sample and edge cases', () => {
     const inp = join(dir, 'in'), out = join(dir, 'out');
     mkdirSync(inp); mkdirSync(out);
     writeFileSync(join(inp, 'a.in'), input);
-    const run = spawnSync('node', [join(root, 'main.mjs')], { env: { ...process.env, I: inp, O: out }, encoding: 'utf8' });
+    const run = spawnSync('node', [join(root, 'main.ts')], { env: { ...process.env, I: inp, O: out }, encoding: 'utf8' });
     assert.equal(run.status, 0, run.stderr);
     assert.equal(readFileSync(join(out, 'a.out'), 'utf8'), expected);
   }
