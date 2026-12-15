@@ -9,7 +9,7 @@ Counts lowercase words with a single regex scan and a `Map`, then sorts by count
 ## Run
 
 ```sh
-node main.mjs
+node main.ts
 ```
 
 ## Test
